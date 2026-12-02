@@ -1,0 +1,11 @@
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-ollama
+langchain-chroma
+langchain-google-genai
+python-dotenv
+pypdf
+pillow
+rank-bm25
+streamlit

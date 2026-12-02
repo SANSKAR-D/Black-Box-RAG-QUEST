@@ -1,0 +1,16 @@
+# Secrets & environment
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated indexes & runtime state
+chroma_db/
+logs_index.db
+threads.json
+uploads/
+
+# External dataset repo
+data/
